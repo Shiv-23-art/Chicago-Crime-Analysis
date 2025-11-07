@@ -1,3 +1,5 @@
+![Chicago Crime Analysis Dashboard](cover_chicago_crime_story.png)
+
 # 🏙️ Chicago Crime Analysis (2017–2021)
 
 ### 📊 Project Overview
